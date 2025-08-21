@@ -1,0 +1,40 @@
+220 ProFTPD Server
+[Client]: ok
+500 OK not understood
+[Client]: pwd
+530 Please login with USER and PASS
+[Client]: user anonymous
+331 Anonymous login ok, send your complete email address as your password
+[Client]: pass anonymous
+230-
+   Welcome to ftp.ibiblio.org, the public ftp server of ibiblio.org.  We
+   hope you find what you're looking for.
+ 
+   If you have any problems or questions, please see
+ 
+   http://www.ibiblio.org/help/
+ 
+   Thanks! 
+ 
+230 Anonymous access granted, restrictions apply
+[Client]: pwd
+257 "/" is the current directory
+[Client]: pwd /pub
+501 Invalid number of arguments
+[Client]: list
+425 Unable to build data connection: Invalid argument
+[Client]: list /
+425 Unable to build data connection: Invalid argument
+[Client]: help
+214-The following commands are recognized (* =>'s unimplemented):
+ CWD     XCWD    CDUP    XCUP    SMNT*   QUIT    PORT    PASV    
+ EPRT    EPSV    ALLO*   RNFR    RNTO    DELE    MDTM    RMD     
+ XRMD    MKD     XMKD    PWD     XPWD    SIZE    SYST    HELP    
+ NOOP    FEAT    OPTS    AUTH*   CCC*    CONF*   ENC*    MIC*    
+ PBSZ*   PROT*   TYPE    STRU    MODE    RETR    STOR    STOU    
+ APPE    REST    ABOR    USER    PASS    ACCT*   REIN*   LIST    
+ NLST    STAT    SITE    MLSD    MLST    
+214 Direct comments to http://www.ibiblio.org/help/
+[Client]: mlist
+500 MLIST not understood
+421 No transfer timeout (300 seconds): closing control connection
